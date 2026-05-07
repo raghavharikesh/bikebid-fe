@@ -35,14 +35,3 @@ npm run dev
 scooter, commuter, cruiser, sports, adventure, electric, cafe_racer, offroad
 (petrol / electric / hybrid).
 
-## What changed vs Carbid FE
-
-- `Car` → `Bike` across models, slices, components, routes
-- New fields: `engine_cc`, `bike_type`, `fuel_type`
-- Transmission expanded: `manual | automatic | cvt | na`
-- Branding text: CarBid → BikeBid
-- File renames: `CarCard` → `BikeCard`, `AddCar` → `AddBike`,
-  `seller/car/` → `seller/bike/`, `CarDetails` → `BikeDetails`,
-  `CarsTab` → `BikesTab`, etc.
-- API endpoints: `/cars` → `/bikes`, `car_questions` → `bike_questions`,
-  `bundle_cars` → `bundle_bikes`, `liked_cars` → `liked_bikes`
